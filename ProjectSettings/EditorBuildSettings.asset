@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/other/menu.unity
     guid: c390966fa1a005648bf010f7004eae00
   - enabled: 1
+    path: Assets/Scenes/other/HowTo.unity
+    guid: 5a93bf308145b1443bec77140dd679f6
+  - enabled: 1
     path: Assets/Scenes/PacMan/Game_One.unity
     guid: da6148b2e08eaec468595d65c02d15fc
   - enabled: 1
